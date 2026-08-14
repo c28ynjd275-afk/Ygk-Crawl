@@ -1,0 +1,12 @@
+YGK Crawl — iPhone install
+
+This package is a Progressive Web App (PWA). To install it on an iPhone:
+1. Host these files at an HTTPS web address.
+2. Open that address in Safari on the iPhone.
+3. Tap Share.
+4. Tap “Add to Home Screen”.
+5. Name it YGK Crawl and tap Add.
+
+It will launch full-screen like an app and can cache the core app for offline use. Map links still require internet.
+
+Important: this is not an App Store-signed .ipa. Publishing as a native iOS App Store app requires an Apple Developer account, Xcode/signing, and App Store Connect.
